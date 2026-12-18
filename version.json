@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.3",
-    "notes":  "修复一键安装.bat闪退(GBK+CRLF)、修复PackageContents.xml标准头部格式、安装与更新自动解除Windows下载安全锁定、兼容AutoCAD 2013~2026+",
+    "version":  "1.0.4",
+    "notes":  "XCLS 新增天正逐点/连续标注(TDbDimension2)与CAD原生标注消零(按选定模数强制吸附测量脚)；侧边栏新增含标注开关",
     "zipUrl":  "BIMArchTools.bundle.zip",
-    "releasedAt":  "2026-12-18 21:01:41"
+    "releasedAt":  "2026-12-18 23:51:36"
 }
