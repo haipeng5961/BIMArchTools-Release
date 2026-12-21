@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.9",
-    "notes":  "修复侧边栏点击「框选区域消零(XCLS)」/「分区加粗(FWW)」时清除提前预选对象的问题；修复参照更新·控色(Fcc)需手动输入VISRETAIN=0的问题，现已自动同步切换并恢复",
+    "version":  "1.0.10",
+    "notes":  "新增升级/安装/启动全链路自检修复：自动清理 AutoCAD 启动组与注册表中残留的旧版 Netload-fcc-lrb.dll 避免覆盖 Fcc/FWW；侧边栏 Fcc 改用专属命令 BIM_FCC 永不被旧插件劫持",
     "zipUrl":  "BIMArchTools.bundle.zip",
-    "releasedAt":  "2026-12-19 12:14:20"
+    "releasedAt":  "2026-12-21 22:31:47"
 }
